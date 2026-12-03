@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "backmod",
+  "version": "1.0.0",
+  "name": "Back Mod",
+  "description": "Back command on death and spawn for 1.21.1",
+  "authors": ["TyGaM34"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.backmod.BackMod"
+    ]
+  },
+  "mixins": [
+    "backmod.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "fabric-api": "*"
+  }
+}
